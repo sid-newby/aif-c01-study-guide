@@ -1,4 +1,4 @@
-# AIF-C01 Study Guide
+# ![AIF-C01 Study Guide](docs/logo.svg)
 
 ![Exam](https://img.shields.io/badge/exam-AIF--C01-ffd400?labelColor=111214)
 ![Exam guide](https://img.shields.io/badge/exam_guide-v1.2-ffd400?labelColor=111214)
@@ -329,7 +329,7 @@ These counts follow the official weights of 20%, 24%, 28%, 14% and 14%.
 | `package.json`, `package-lock.json` | Install the Convex tool. The page does not use them. |
 | `.vercelignore` | Only used if you host on Vercel. Lists the files to publish. |
 | `DESIGN.md` | Colors, type, components and diagrams, and the rules for using them |
-| `docs/` | Screenshots for this page |
+| `docs/` | Logo, standalone mark and screenshots for this page |
 
 ## Edit the content
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">An open book with a five-stop route leading up and to the right</title>
+  <rect width="160" height="160" fill="#ffd400"/>
+  <g fill="none" stroke="#101113" stroke-width="8">
+    <path d="M21 63Q39 51 74 74Q109 51 127 63V119Q107 109 74 131Q41 109 21 119Z M74 74V131"/>
+    <path d="M116 59L141 34M120 34H141V55"/>
+  </g>
+  <g fill="#ffd400" stroke="#101113" stroke-width="4.5">
+    <circle cx="32" cy="59" r="6.75"/>
+    <circle cx="53" cy="63" r="6.75"/>
+    <circle cx="74" cy="74" r="6.75"/>
+    <circle cx="95" cy="63" r="6.75"/>
+    <circle cx="116" cy="59" r="6.75"/>
+  </g>
+</svg>
