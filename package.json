@@ -1,0 +1,12 @@
+{
+  "name": "aif-c01-study-guide",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "convex": "^1.52.0"
+  },
+  "allowScripts": {
+    "esbuild@0.27.0": true
+  }
+}
